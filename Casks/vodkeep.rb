@@ -1,9 +1,9 @@
 cask "vodkeep" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.6"
-  sha256 arm:   "5b7cde49036a5f4968df737b5ba8a557574d0fb9e10898ae7300b12a734db410",
-         intel: "7333fd342ed7544b5d6620798aeddd628a4293f0f5902ae11337ae8a3e125b27"
+  version "1.0.7"
+  sha256 arm:   "103d73e6e83895aaa3a432c2e4e87762999f42ea7b228721d8cabade618c9f37",
+         intel: "d29a0556bc023fb4e04a31fcee805bc8c8d6de17a4925c3d2d2d54ca7b3b8984"
 
   url "https://r2.vodkeep.com/vodkeep/releases/vodkeep-#{version}-#{arch}.dmg"
   name "VodKeep"
